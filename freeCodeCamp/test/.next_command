@@ -181,3 +181,6 @@ cd client/assets/images
 cd ../../..
 cd images
 ls --color=auto
+cp header.png ..
+rm ../header.png
+mv header.png ..
