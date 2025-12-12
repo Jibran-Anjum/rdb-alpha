@@ -222,3 +222,6 @@ find
 rm --help
 rm -r fonts/
 ls --color=auto
+mkdir package.json
+rm -rf package.json/
+touch package.json
