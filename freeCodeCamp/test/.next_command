@@ -200,3 +200,6 @@ find ./clinet/assets/images
 find ./client/assets/images
 find
 rmdir images
+mv images/background.jpg ./client/assets/images/
+mv ./client/assets/images/background.jpg ./images/
+rm images/background.jpg
