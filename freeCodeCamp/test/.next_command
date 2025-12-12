@@ -128,3 +128,12 @@ __vsc_prompt_cmd_original
 ls --color=auto
 cd ..
 ls --color=auto
+rm header
+cp ./images/header.png ..
+ls --color=auto
+cd images/
+ls --color=auto
+cp header.png ../
+cd ..
+ls --color=auto
+rm header.png
