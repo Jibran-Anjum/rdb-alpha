@@ -243,3 +243,7 @@ ls --color=auto
 mv website website-boilerplate
 ls --color=auto
 cp --help
+cp -r website-boilerplate/ jibrans-website
+rm -rf jibrans-website/
+cp website-boilerplate/ toms-website
+cp -r website-boilerplate/ toms-website
